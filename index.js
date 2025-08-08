@@ -116,7 +116,7 @@ app.use("/api/questions", questionRoutes);
 app.use("/api/responses", responseRoutes);
 app.use("/api/upload", uploadRoute);
 
-// ======================= Global Error Handler ==========================
+
 app.use((err, req, res, next) => {
     console.error("❌ Global Error:", err.message);
     res.status(err.status || 500).json({
